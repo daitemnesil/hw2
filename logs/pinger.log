@@ -1,0 +1,43 @@
+2025-09-26 19:45:27,786 - INFO - Сервис мониторинга PostgreSQL запущен. Интервал: 5 минут
+2025-09-26 19:45:31,549 - ERROR - Ошибка подключения к БД: could not translate host name "postgres" to address: Name does not resolve
+
+2025-09-26 19:50:32,888 - ERROR - Ошибка подключения к БД: could not translate host name "postgres" to address: Try again
+
+2025-09-26 19:51:41,720 - INFO - Сервис мониторинга PostgreSQL запущен. Интервал: 5 минут
+2025-09-26 19:51:46,724 - ERROR - Ошибка подключения к БД: could not translate host name "postgres" to address: Try again
+
+2025-09-26 19:55:01,279 - INFO - Сервис мониторинга PostgreSQL запущен. Интервал: 5 минут
+2025-09-26 19:55:05,027 - ERROR - Ошибка подключения к БД: could not translate host name "postgres" to address: Name does not resolve
+
+2025-09-26 19:58:56,657 - INFO - Сервис мониторинга PostgreSQL запущен. Интервал: 5 минут
+2025-09-26 19:59:00,424 - ERROR - Ошибка подключения к БД: could not translate host name "postgres" to address: Name does not resolve
+
+2025-09-26 20:04:01,750 - ERROR - Ошибка подключения к БД: could not translate host name "postgres" to address: Try again
+
+2025-09-26 20:06:41,216 - INFO - Сервис мониторинга PostgreSQL запущен. Интервал: 5 минут
+2025-09-26 20:06:41,243 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 20:11:41,318 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 20:16:41,401 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 20:21:41,489 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 20:26:41,573 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:00:05,919 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:05:06,004 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:10:06,090 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:15:06,175 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:20:06,263 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:25:06,349 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:30:06,434 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:35:06,518 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:40:06,603 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:45:06,691 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:50:06,779 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-26 22:55:06,868 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+
+
+
+2025-09-27 07:52:20,101 - INFO - Сервис мониторинга PostgreSQL запущен. Интервал: 5 минут
+2025-09-27 07:52:20,102 - INFO - Ожидание запуска PostgreSQL (30 секунд)...
+2025-09-27 07:52:50,139 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-27 07:57:50,218 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-27 08:02:50,302 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2025-09-27 08:07:50,389 - INFO - Успешное подключение. Версия: PostgreSQL 16.10 (Debian 16.10-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit

@@ -1,0 +1,7 @@
+{
+    "host": "hw2-postgres",
+    "port": 5432,
+    "database": "mydatabase",
+    "sslmode": "prefer",
+    "options": ""
+}
